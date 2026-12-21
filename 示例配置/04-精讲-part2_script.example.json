@@ -1,0 +1,507 @@
+{
+  "voice_id": "multi_female_tuanzi_v3_uranus_bigtts",
+  "speeds": {
+    "en_full": 1.04,
+    "zh": 1.18,
+    "en_chunk": 1.03,
+    "summary": 1.16,
+    "closing": 1.04
+  },
+  "items": [
+    {
+      "id": 1,
+      "src_sentence": 4,
+      "rows": [
+        {
+          "label": "",
+          "text": "Whether",
+          "bold": true,
+          "green": true,
+          "big": true
+        },
+        {
+          "label": "A",
+          "text": "it's getting into a more consistent workout routine,",
+          "bold": false
+        },
+        {
+          "label": "B",
+          "text": "decreasing my screen time,",
+          "bold": false
+        },
+        {
+          "label": "C",
+          "text": "or becoming more intentional with how I spend my money,",
+          "bold": false
+        },
+        {
+          "label": "主句",
+          "text": "a fresh start for the new year can be incredibly motivating.",
+          "bold": true
+        }
+      ],
+      "gist_zh": "无论是养成更规律的健身习惯、减少刷手机的时间，还是更有意识地去花钱，新年的全新开始都能带来极大的动力。",
+      "formula": "Whether A, B, or C,  + 主句",
+      "note_lines": [
+        "三个动名词短语并列，都跟在 Whether 后面；",
+        "主句其实只有后半句：a fresh start ... can be motivating."
+      ],
+      "phrases": [
+        {
+          "en": "become more intentional with",
+          "zh": "对……更有意识 更有目的地安排"
+        },
+        {
+          "en": "a fresh start",
+          "zh": "崭新的开始"
+        }
+      ],
+      "en_full": "Whether it's getting into a more consistent workout routine, decreasing my screen time, or becoming more intentional with how I spend my money, a fresh start for the new year can be incredibly motivating.",
+      "zh": "Whether 后面是三个并列的动名词，都是让步条件。真正的主干在最后：a fresh start can be incredibly motivating，一次全新的开始会特别激励人。记两个表达：get into a routine 养成习惯；be intentional with 对什么更有意识。",
+      "en_chunk": "a fresh start for the new year can be incredibly motivating."
+    },
+    {
+      "id": 2,
+      "src_sentence": 5,
+      "rows": [
+        {
+          "label": "",
+          "text": "But lately, as I scroll through social media,",
+          "bold": false
+        },
+        {
+          "label": "主语",
+          "text": "having a 2027 rebrand",
+          "bold": true
+        },
+        {
+          "label": "谓语",
+          "text": "already feels so overwhelming",
+          "bold": true
+        },
+        {
+          "label": "",
+          "text": "— and 2027 isn't even here yet.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "但最近我刷社交媒体时，光是想到要做“2027 形象重塑”就已经觉得压力巨大——可 2027 年甚至还没到。",
+      "formula": "Having a 2027 rebrand  feels overwhelming.",
+      "note_lines": [
+        "as I scroll... 是时间状语从句；",
+        "主语是动名词短语，所以谓语用单数 feels。"
+      ],
+      "phrases": [
+        {
+          "en": "scroll through",
+          "zh": "刷（手机） 浏览"
+        },
+        {
+          "en": "overwhelming",
+          "zh": "压力山大的 难以招架的"
+        }
+      ],
+      "en_full": "But lately, as I scroll through social media, having a 2027 rebrand already feels so overwhelming — and 2027 isn't even here yet.",
+      "zh": "as I scroll through social media 是时间状语从句，意思是当我刷社交媒体的时候。主句的主语是动名词短语 having a 2027 rebrand，所以谓语用单数 feels。记两个词：scroll through 刷手机；overwhelming 压力山大的。",
+      "en_chunk": "having a 2027 rebrand already feels so overwhelming"
+    },
+    {
+      "id": 3,
+      "src_sentence": 6,
+      "rows": [
+        {
+          "label": "主干",
+          "text": "My feed is filled with people sharing their plans for",
+          "bold": true
+        },
+        {
+          "label": "四并列",
+          "text": "5 a.m. morning routines,",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "perfectly curated weekly schedules,",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "intense workout plans,",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "and lengthy lists of their 2027 goals.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "我的信息流里全是分享这些内容的人：清晨 5 点的作息计划、精心安排的每周日程、高强度健身计划，以及长长的 2027 目标清单。",
+      "formula": "be filled with + 人 + doing",
+      "note_lines": [
+        "people sharing... 是宾语加现在分词作宾补；",
+        "后面四个名词短语并列，都是 sharing 的宾语。"
+      ],
+      "phrases": [
+        {
+          "en": "be filled with",
+          "zh": "充满 满是"
+        },
+        {
+          "en": "perfectly curated",
+          "zh": "精心筛选整理的"
+        }
+      ],
+      "en_full": "My feed is filled with people sharing their plans for 5 a.m. morning routines, perfectly curated weekly schedules, intense workout plans, and lengthy lists of their 2027 goals.",
+      "zh": "people sharing their plans 是 people 加现在分词，表示正在分享计划的人。后面四个名词短语一直并列到句尾，都是 sharing 的宾语。记两个表达：be filled with 充满；perfectly curated 精心安排的。",
+      "en_chunk": "My feed is filled with people sharing their plans"
+    },
+    {
+      "id": 4,
+      "src_sentence": 7,
+      "rows": [
+        {
+          "label": "主语",
+          "text": "What started as an aspiration to make a few positive changes",
+          "bold": true
+        },
+        {
+          "label": "谓语",
+          "text": "now feels like a checklist of everything",
+          "bold": true
+        },
+        {
+          "label": "定从",
+          "text": "I need to fix about myself.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "最初只是想做几个积极改变的愿望，现在却变成了一张“我需要修正自己的一切”的清单。",
+      "formula": "What started as A  now feels like B.",
+      "note_lines": [
+        "主语是 What... 引导的主语从句；",
+        "everything 后面 I need to fix 是省略 that 的定语从句。"
+      ],
+      "phrases": [
+        {
+          "en": "aspiration",
+          "zh": "愿望 志向"
+        },
+        {
+          "en": "feel like",
+          "zh": "感觉像是"
+        }
+      ],
+      "en_full": "What started as an aspiration to make a few positive changes now feels like a checklist of everything I need to fix about myself.",
+      "zh": "What started as an aspiration 是主语从句，意思是当初只是愿望的东西。谓语是 now feels like。everything 后面的 I need to fix about myself 是省略了 that 的定语从句。记两个词：aspiration 愿望；checklist 清单。",
+      "en_chunk": "What started as an aspiration now feels like a checklist"
+    },
+    {
+      "id": 5,
+      "src_sentence": 11,
+      "rows": [
+        {
+          "label": "主句",
+          "text": "I'd go into January with a lengthy list of goals,",
+          "bold": true
+        },
+        {
+          "label": "伴随",
+          "text": "convinced that the new year was going to be the perfect time",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "to overhaul every lifelong habit",
+          "bold": false
+        },
+        {
+          "label": "定从",
+          "text": "I've built overnight.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "我总会带着一长串目标进入 1 月，坚信新年是把所有老习惯彻底改造的最佳时机——哪怕这些习惯是我长期形成的。",
+      "formula": "I'd go..., convinced that...",
+      "note_lines": [
+        "convinced that... 是过去分词短语作伴随状语；",
+        "every lifelong habit I've built 里，I've built 是定语从句。"
+      ],
+      "phrases": [
+        {
+          "en": "overhaul",
+          "zh": "彻底改造 大翻修"
+        },
+        {
+          "en": "lifelong habit",
+          "zh": "长期养成的习惯"
+        }
+      ],
+      "en_full": "I'd go into January with a lengthy list of goals, convinced that the new year was going to be the perfect time to overhaul every lifelong habit I've built overnight.",
+      "zh": "convinced that 是过去分词短语作伴随状语，说明我当时的状态：坚信新年是彻底改造习惯的最佳时机。habit 后面的 I've built 是省略 that 的定语从句。记两个词：overhaul 彻底改造；lifelong habit 长期习惯。",
+      "en_chunk": "convinced that the new year was going to be the perfect time to overhaul every lifelong habit"
+    },
+    {
+      "id": 6,
+      "src_sentence": 13,
+      "rows": [
+        {
+          "label": "",
+          "text": "It's easy to feel inspired at 3 a.m.",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "when I'm planning my dream routine,",
+          "bold": false
+        },
+        {
+          "label": "主语",
+          "text": "but actually incorporating those changes into my everyday life",
+          "bold": true
+        },
+        {
+          "label": "",
+          "text": "when I wake up in the morning",
+          "bold": false
+        },
+        {
+          "label": "谓语",
+          "text": "is a different story.",
+          "bold": true
+        }
+      ],
+      "gist_zh": "凌晨 3 点规划梦想日程时，很容易热血上头；但真正要在早上醒来后把这些改变融入日常生活，就是另一回事了。",
+      "formula": "It's easy to do A, but doing B is a different story.",
+      "note_lines": [
+        "前半是 It's easy to do... 形式主语；",
+        "后半主语是动名词短语 incorporating...，谓语是 is。"
+      ],
+      "phrases": [
+        {
+          "en": "incorporate A into B",
+          "zh": "把 A 融入 B"
+        },
+        {
+          "en": "a different story",
+          "zh": "完全是另一回事"
+        }
+      ],
+      "en_full": "It's easy to feel inspired at 3 a.m. when I'm planning my dream routine, but actually incorporating those changes into my everyday life when I wake up in the morning is a different story.",
+      "zh": "前半句是形式主语 It's easy to do something。后半句真正的主语是动名词短语 actually incorporating those changes into my everyday life，谓语是 is。记两个表达：incorporate A into B 把 A 融入 B；a different story 完全是另一回事。",
+      "en_chunk": "actually incorporating those changes into my everyday life is a different story"
+    },
+    {
+      "id": 7,
+      "src_sentence": 14,
+      "rows": [
+        {
+          "label": "时间",
+          "text": "And when I inevitably skipped a workout,",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "chose to scroll instead of read,",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "or fell behind on other goals,",
+          "bold": false
+        },
+        {
+          "label": "主句",
+          "text": "it often felt easier to just abandon the entire plan",
+          "bold": true
+        },
+        {
+          "label": "",
+          "text": "than to continue.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "而当我不可避免地漏掉一次锻炼时，比如选择刷手机而不是读书，或者在其他目标上落后时，往往觉得干脆放弃整个计划比继续下去更容易。",
+      "formula": "It felt easier to do A than to do B.",
+      "note_lines": [
+        "when 后三个过去式动词并列；",
+        "it 是形式主语，真正主语是 to abandon the entire plan。"
+      ],
+      "phrases": [
+        {
+          "en": "fall behind on",
+          "zh": "在……上落后"
+        },
+        {
+          "en": "abandon",
+          "zh": "放弃 抛弃"
+        }
+      ],
+      "en_full": "And when I inevitably skipped a workout, chose to scroll instead of read, or fell behind on other goals, it often felt easier to just abandon the entire plan than to continue.",
+      "zh": "when 后面三个过去式动词并列：skipped，chose，fell behind。主句里 it 是形式主语，真正的主语是 to abandon the entire plan。比较结构是 easier to do A than to do B。记两个词：fall behind on 在什么上落后；abandon 放弃。",
+      "en_chunk": "it often felt easier to just abandon the entire plan than to continue"
+    },
+    {
+      "id": 8,
+      "src_sentence": 17,
+      "rows": [
+        {
+          "label": "条件",
+          "text": "For example, if I want to become more consistent with reading",
+          "bold": false
+        },
+        {
+          "label": "",
+          "text": "and staying off my phone,",
+          "bold": false
+        },
+        {
+          "label": "主句",
+          "text": "I can start by setting aside 30 minutes",
+          "bold": true
+        },
+        {
+          "label": "",
+          "text": "every night before bed to read",
+          "bold": true
+        },
+        {
+          "label": "对比",
+          "text": "rather than spending that time scrolling social media.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "比如，如果我想更坚持阅读、少碰手机，我可以先从每晚睡前留出 30 分钟来读书开始，而不是把那段时间花在刷社交媒体上。",
+      "formula": "start by doing A rather than doing B",
+      "note_lines": [
+        "if 引导条件状语从句；",
+        "主句是 I can start by setting aside...，rather than spending 与之对举。"
+      ],
+      "phrases": [
+        {
+          "en": "set aside",
+          "zh": "留出（时间）"
+        },
+        {
+          "en": "stay off my phone",
+          "zh": "不碰手机"
+        }
+      ],
+      "en_full": "For example, if I want to become more consistent with reading and staying off my phone, I can start by setting aside 30 minutes every night before bed to read rather than spending that time scrolling social media.",
+      "zh": "if 引导条件状语从句，主句是 I can start by setting aside 30 minutes。rather than spending 和前面的 setting aside 对举，表示而不是。记两个表达：set aside 留出时间；stay off my phone 不碰手机。",
+      "en_chunk": "I can start by setting aside 30 minutes every night before bed to read"
+    },
+    {
+      "id": 9,
+      "src_sentence": 22,
+      "rows": [
+        {
+          "label": "前半",
+          "text": "Ultimately, I still want 2027 to be a year of growth,",
+          "bold": false
+        },
+        {
+          "label": "转折",
+          "text": "but I don't want to spend it chasing",
+          "bold": true
+        },
+        {
+          "label": "",
+          "text": "an unrealistic version of myself",
+          "bold": true
+        },
+        {
+          "label": "定从",
+          "text": "that I created before the year even started.",
+          "bold": false
+        }
+      ],
+      "gist_zh": "说到底，我仍然希望 2027 年是成长的一年，但我不想把它花在追逐一个不现实的自己上——那个形象是我在一年还没开始前就造出来的。",
+      "formula": "spend time doing something",
+      "note_lines": [
+        "spend it chasing... 是 spend time doing 结构；",
+        "that I created... 是定语从句，修饰 version of myself。"
+      ],
+      "phrases": [
+        {
+          "en": "ultimately",
+          "zh": "说到底 最终"
+        },
+        {
+          "en": "unrealistic",
+          "zh": "不切实际的"
+        }
+      ],
+      "en_full": "Ultimately, I still want 2027 to be a year of growth, but I don't want to spend it chasing an unrealistic version of myself that I created before the year even started.",
+      "zh": "前半句是 want 2027 to be a year of growth。转折后面是 spend it chasing，属于 spend time doing 结构。that I created before the year even started 是定语从句，修饰 version of myself。记两个词：ultimately 说到底；unrealistic 不切实际的。",
+      "en_chunk": "I don't want to spend it chasing an unrealistic version of myself"
+    },
+    {
+      "id": 10,
+      "src_sentence": 23,
+      "rows": [
+        {
+          "label": "主语",
+          "text": "After all, becoming a better version of myself",
+          "bold": true
+        },
+        {
+          "label": "谓语",
+          "text": "shouldn't require becoming an entirely new person overnight.",
+          "bold": true
+        }
+      ],
+      "gist_zh": "毕竟，成为更好的自己，不应该需要一夜之间变成另一个人。",
+      "formula": "Becoming A shouldn't require becoming B.",
+      "note_lines": [
+        "主语是动名词短语 becoming a better version of myself；",
+        "宾语也是动名词，两个 becoming 首尾呼应。"
+      ],
+      "phrases": [
+        {
+          "en": "require",
+          "zh": "需要"
+        },
+        {
+          "en": "overnight",
+          "zh": "一夜之间"
+        }
+      ],
+      "en_full": "After all, becoming a better version of myself shouldn't require becoming an entirely new person overnight.",
+      "zh": "主语是动名词短语 becoming a better version of myself，谓语是 shouldn't require。宾语也是动名词 becoming an entirely new person，两个 becoming 首尾呼应。记两个词：require 需要；overnight 一夜之间。",
+      "en_chunk": "becoming a better version of myself shouldn't require becoming an entirely new person"
+    }
+  ],
+  "summary": {
+    "title_en": "Five patterns to take away",
+    "title_zh": "句型速记",
+    "items": [
+      {
+        "en": "Whether A, B, or C, + main clause",
+        "zh": "不管是 A、B 还是 C，主句照常",
+        "src": "第 4 句"
+      },
+      {
+        "en": "It's easy to..., but actually doing... is a different story",
+        "zh": "想起来容易，真做是另一回事",
+        "src": "第 13 句"
+      },
+      {
+        "en": "it felt easier to do A than to do B",
+        "zh": "觉得做 A 比做 B 更容易",
+        "src": "第 14 句"
+      },
+      {
+        "en": "start by doing A rather than doing B",
+        "zh": "先从 A 开始，而不是 B",
+        "src": "第 17 句"
+      },
+      {
+        "en": "spend time doing",
+        "zh": "花时间做某事",
+        "src": "第 22 句"
+      }
+    ],
+    "zh": "最后，用五个句型带走今天的重点。第一，Whether A，B，or C，加主句，不管是 A、B 还是 C，主句照常。第二，It's easy to，but actually doing，is a different story，想起来容易，真做是另一回事。第三，it felt easier to do A than to do B，觉得做 A 比做 B 更容易。第四，start by doing A rather than doing B，先从 A 开始，而不是 B。第五，spend time doing，花时间做某事。",
+    "closing_en": "That's all for today's breakdown."
+  }
+}

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 运行中间产物（会按每期重新生成）
+frames*/
+audio_para/
+audio_part2/
+build/
+part2_cards/
+master*.wav
+part2_master.wav
+part2_base.mp4
+base*.mp4
+*.srt
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+{
+  "background": "复用资产/示例封面/seed_centered.png",
+  "output": "封面输出/第01期-一粒种子-居中.png",
+  "canvas": [1920, 1200],
+  "center_x": 960,
+  "colors": {
+    "ink": [12, 12, 12],
+    "accent": [16, 138, 92]
+  },
+  "brand_mark": {
+    "enabled": true,
+    "x": 960,
+    "y": 145,
+    "w": 52,
+    "h": 30,
+    "angle": -30,
+    "color": [16, 138, 92]
+  },
+  "title_size": 128,
+  "accent_italic_size": 166,
+  "title_baselines": [332, 472],
+  "title_lines": [
+    [
+      {"text": "A ", "style": "regular"},
+      {"text": "Softer", "style": "accent_italic"},
+      {"text": " Start", "style": "regular"}
+    ],
+    [
+      {"text": "to the 2027 Reset", "style": "regular"}
+    ]
+  ],
+  "subtitle_size": 82,
+  "subtitle_baseline": 606,
+  "subtitle": [
+    {"text": "2027，", "style": "ink"},
+    {"text": "温柔地", "style": "accent"},
+    {"text": "重新开始", "style": "ink"}
+  ]
+}
