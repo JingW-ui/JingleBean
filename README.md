@@ -67,3 +67,7 @@ export TTS_API_KEY="..."   # 豆包 TTS 3.0
 ## 制作声明
 
 本播客的视频、封面与发布流程由豆包全程参与制作与发布；文字素材来自公开文章，仅供英语学习使用。
+
+## License
+
+MIT License © 2026 JingW-ui。详见 [LICENSE](LICENSE)。
