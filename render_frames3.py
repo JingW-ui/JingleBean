@@ -4,8 +4,9 @@
 Changes vs v2:
   - brand "Jingle Bean" + new title / end cards ("Welcome to Jingle Bean." / "See you next time.")
   - bottom-right TTS credit watermark removed
-  - main area: the English paragraph of the current part stays on screen; words already read are
-    black, the word being spoken right now is bold GREEN, words not yet read are grey
+  - main area: the English paragraph of the current part stays on screen in black;
+    the word being spoken right now is pure YELLOW (#FF9000) and slightly enlarged (1.11x),
+    then returns to normal. No grey text is used anywhere in the body or bottom subtitles.
   - one frame is produced for every word event (karaoke-style), named w0000.png ...
 """
 import functools
@@ -70,10 +71,10 @@ RAIL_H = 4
 RAIL_X0, RAIL_X1 = MX, W - MX
 
 PARA_INK = (12, 12, 12)
-PARA_DIM = (172, 172, 172)      # sentences not being read (darker than before, easier to read)
-PARA_FUTURE = (104, 104, 104)   # part of the active sentence, not read yet
-SUB_ZH_COLOR = (12, 12, 12)
-SUB_EN_COLOR = (74, 74, 74)
+PARA_DIM = PARA_INK              # all body text stays black except the spoken word
+PARA_FUTURE = PARA_INK           # no gray: spoken word uses yellow + slight scale only
+SUB_ZH_COLOR = PARA_INK
+SUB_EN_COLOR = PARA_INK
 SUB_RULE_Y = 816
 SUB_ZH_CY = 862
 SUB_EN_CY = 930
@@ -173,8 +174,9 @@ class ParaLayout:
                                     "start": w["start"], "end": w["end"]})
             self.sent_tokens[s["idx"]] = ids
         # Every token occupies its regular-width slot and the layout is computed ONCE per
-        # paragraph, so nothing moves while words light up.  The word being spoken is drawn
-        # GREEN with a same-colour stroke (faux bold) which does not change its advance width.
+        # paragraph, so nothing moves while words light up.  All non-current words stay black;
+        # the word being spoken is drawn pure YELLOW and slightly enlarged (capped so it never
+        # collides with neighbours), then returns to the normal size and black colour.
         for size in range(52, 27, -2):
             fr = _font(LIB_SERIF, size)
             space = fr.getlength(" ") + 7   # a little extra room so the popped-up word never collides
@@ -345,7 +347,7 @@ def main():
             draw_subtitles(d, c)
             draw_footer(img, d)
             name = f"w{seq:04d}.png"
-            img.save(os.path.join(FRAMES, name), optimize=True)
+            img.save(os.path.join(FRAMES, name), compress_level=1)
             events.append([name, ts, te, c["idx"], cur_ti])
             seq += 1
     events.append(["card_end.png", end_card_start, tl["total"], None, None])
